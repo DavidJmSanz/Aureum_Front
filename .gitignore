@@ -1,0 +1,12 @@
+.idea/
+.env
+.env.*
+!.env.example
+**/node_modules/
+**/dist/
+**/.angular/
+**/coverage/
+**/.vscode/mcp.json
+*.log
+.DS_Store
+Thumbs.db
